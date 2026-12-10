@@ -1,0 +1,16 @@
+# Konfigurasi database lokal
+koneksi.php
+cek_koneksi.php
+
+# File rahasia
+.env
+.env.*
+
+# Backup database
+*.sql
+*.sql.zip
+
+# File sementara
+*.log
+.DS_Store
+Thumbs.db
